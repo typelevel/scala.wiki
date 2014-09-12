@@ -39,7 +39,7 @@ However, in some cases developers may wish to make `tlc` more restrictive by rej
 * Moderate complexity: simple local code review should be able to correct all issues.
 * Severe complexity: major code restructuring may be required to work around changes.
 
-These categories are not set in stone, but are provided to illustrate how `-Z` options which break source compatibility should be understood. The lower the impact and complexity of a change, the easier it is to justify its inclusion in `tlc` (and also, the easier it is to include it in `-Zomnibus`, a collection of flags expected to be useful to Typelevel projects).
+These categories are not set in stone, but are provided to illustrate how `-Z` options which break source compatibility should be understood. The lower the impact and complexity of a change, the easier it is to justify its inclusion in `tlc` (and also, the easier it is to include it in `-Zomnibus`, a collection of flags expected to be useful to most projects and authors).
 
 Note that all of these categories assume that code which is successfully compiled by `scalac` and `tlc` will have the same semantics and performance characteristics. The next section addresses cases where that may not be true.
 
