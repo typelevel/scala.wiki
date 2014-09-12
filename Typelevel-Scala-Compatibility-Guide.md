@@ -61,7 +61,7 @@ Semantic incompatibilities are more serious than source incompatibility, since a
 Here are some broad categories of possible semantic incompatibilities:
 
 * Bug fixes: fix behavior widely-acknowledged as erroneous (deadlock, crash, etc.)
-* Efficiency improvements: improve performance, but may reorder (or skip) effects.
+* Efficiency improvements: improve performance, but may reorder (or skip) side-effects.
 * Type changes: might change the result type/value of particular expressions.
 * Major changes: some combination of the previous three.
 
