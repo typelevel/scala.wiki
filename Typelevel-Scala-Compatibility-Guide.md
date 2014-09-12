@@ -1,7 +1,5 @@
 # Typelevel Scala Compatibility Guide
 
-by [Erik Osheim](http://twitter.com/d6)
-
 ## Introduction
 
 Since [Miles Sabin](http://twitter.com/milessabin)'s [announcement](http://typelevel.org/blog/2014/09/02/typelevel-scala.html) of the *Typelevel Scala* fork there has been a flurry of activity in suggesting changes, opening issues, and submitting patches. This is exciting, and an indication of the promise that this fork has.
