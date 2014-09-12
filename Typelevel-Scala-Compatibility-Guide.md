@@ -8,6 +8,10 @@ Many of the proposed changes may create compatibility challenges. The introducto
 
 This post tries to lay out what that means in concrete terms. It is indebted to [Daniel Spiewak](http://twitter.com/djspiewak)'s [initial proposal](https://github.com/typelevel/scala/issues/14#issuecomment-54532567) for compatibility rules.
 
+## Versions
+
+For now, `tlc` is expected to have versions corresponding to every `scalac` release. So when we say `tlc` must be compatible with `scalac`, we mean that `tlc-2.x.y` must be compatible with `scalac-2.x.y`.
+
 ## Binary compatibility
 
 The expectation is that `tlc` and `scalac` will be binary compatible. In other words, classfiles created by `scalac` should be usable with `tlc`, and classfiles created by `tlc` should be usable with `scalac`. For now this is a hard requirement: `-Z` flags will not be allowed to supersede this requirements.
