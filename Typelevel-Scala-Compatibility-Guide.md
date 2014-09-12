@@ -18,7 +18,7 @@ The expectation is that `tlc` and `scalac` will be binary compatible. In other w
 
 If `tlc` defines new types, annotations, or any other objects which must be available at runtime, they will need to be provided some kind of *TLC-specific JAR* which could be used with `tlc` or `scalac`. Thus, code using these features would maintain binary compatibility with `scalac`.
 
-The only possible exceptions to this binary compatibility story might involve modularization efforts, where packages could be moved from a core jar into an external compatibility jar. *Even this should be undertaken with caution*.
+The only possible exceptions to this binary compatibility story might involve modularization efforts, where packages could be moved from a core jar into an external compatibility jar. *This should only be undertaken with caution and careful planning*.
 
 ## Source compatibility
 
