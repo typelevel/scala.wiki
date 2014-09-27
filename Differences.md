@@ -1,6 +1,15 @@
 ## [Byte and Short literals](https://github.com/typelevel/scala/pull/12)
 
+```scala
+val x: Byte = 127z
+val y: Short = 32767s
+```
+
 ## [Primes at end of identifiers](https://github.com/typelevel/scala/pull/29)
+
+```scala
+val x' = 42
+```
 
 ## [-Zirrefutable-generator-patterns](https://github.com/typelevel/scala/pull/1)
 
