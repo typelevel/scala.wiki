@@ -4,6 +4,42 @@
 
 ## [-Zirrefutable-generator-patterns](https://github.com/typelevel/scala/pull/1)
 
+The flag `-Zirrefutable-generator-patterns` disables for-comprehension desugaring to use `withFilter`. For example, this code:
+
+```scala
+object Irrefutable {
+  for {
+    (x, _) <- Some((1, 2))
+  } yield x
+}
+```
+
+Without `-Zirrefutable-generator-patterns` will desugar into:
+
+```scala
+Some(scala.Tuple2(1, 2)).withFilter(((check$ifrefutable$1) => check$ifrefutable$1: @scala.unchecked match {
+  case scala.Tuple2((x @ _), _) => true
+  case _ => false
+})).map(((x$1) => x$1: @scala.unchecked match {
+  case scala.Tuple2((x @ _), _) => x
+}))
+```
+
+But under `-Zirrefutable-generator-patterns`, the code will desugar into:
+
+```scala
+Some(scala.Tuple2(1, 2)).map(((x$1) => x$1 match {
+  case scala.Tuple2((x @ _), _) => x
+}))
+```
+
+This has a few practical differences:
+
+* Without the flag, non-matching values will be filtered out
+* With the flag, partial patterns will trigger a warning and `scala.MatchError` could be thrown at runtime
+* Without the flag, you can't have patterns on the left hand side unless the right hand side has `withFilter`
+* With the flag, for-comprehension desugaring only needs `flatMap` and `map`
+
 ## [@implicitAmbiguous annotation](https://github.com/typelevel/scala/pull/32)
 
 It's now possible to customize the error message given upon an ambiguous implicit error. This is feature request [SI-6806](https://issues.scala-lang.org/browse/SI-6806):
