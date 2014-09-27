@@ -8,7 +8,7 @@
 
 It's now possible to customize the error message given upon an ambiguous implicit error. This is feature request [SI-6806](https://issues.scala-lang.org/browse/SI-6806):
 
-```
+```scala
 object Ambiguous {
   @typelevel.annotation.implicitAmbiguous("any2stringadd is disabled for ${A}")
   implicit def any2stringaddamb1[A](self: A): any2stringadd[A] = ???
