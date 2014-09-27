@@ -8,4 +8,4 @@
 
 ## [Color REPL](https://github.com/typelevel/scala/pull/63)
 
-![screen shot 2014-09-22 at 9 14 21 am](https://cloud.githubusercontent.com/assets/37715/4394474/c501ce74-4421-11e4-918e-38cd8cac49b4.png)
+![screen shot 2014-09-27 at 1 06 59 pm](https://cloud.githubusercontent.com/assets/37715/4431806/9e9cdae4-4679-11e4-84cb-3c97c2e813d7.png)
