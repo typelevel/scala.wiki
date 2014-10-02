@@ -87,7 +87,7 @@ Simple example:
 trait Monad[M[_]]
 
 // the old method using type projections
-trait LeftMonad[R] extends Monad[({ type L[x] = Either[x, R] })#L]
+trait LeftMonad[R] extends Monad[({ type U[x] = Either[x, R] })#U]
 
 // the new method, using an explicit type lambda
 trait RightMonad[L] extends Monad[[y] => Either[L, y]]
