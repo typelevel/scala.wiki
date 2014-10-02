@@ -76,3 +76,28 @@ Gives:
 ## [Color REPL](https://github.com/typelevel/scala/pull/63)
 
 ![screen shot 2014-09-27 at 1 06 59 pm](https://cloud.githubusercontent.com/assets/37715/4431806/9e9cdae4-4679-11e4-84cb-3c97c2e813d7.png)
+
+## [Type Lambdas](https://github.com/typelevel/scala/pull/71)
+
+New syntax for type lambdas, removing the need to encode them as type projections:
+
+Simple example:
+
+```scala
+trait Monad[M[_]]
+
+// the old method using type projections
+trait LeftMonad[R] extends Monad[({ type L[x] = Either[x, R] })#L]
+
+// the new method, using an explicit type lambda
+trait RightMonad[L] extends Monad[[y] => Either[L, y]]
+```
+
+Here are some other examples:
+
+```scala
+[x] => (x, x)
+[x, y] => (x, Int) => y
+[x[_]] => x[Double]
+[+x, -y] => Function1[y, x]
+```
