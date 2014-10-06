@@ -11,6 +11,13 @@ val y: Short = 32767s
 val x' = 42
 ```
 
+## [Currency symbols in identifiers](https://github.com/typelevel/scala/pull/48)
+
+```scala
+val £ = "Sterling"
+val ¥ = "Yen"
+```
+
 ## [-Zirrefutable-generator-patterns](https://github.com/typelevel/scala/pull/1)
 
 The flag `-Zirrefutable-generator-patterns` disables for-comprehension desugaring to use `withFilter`. For example, this code:
