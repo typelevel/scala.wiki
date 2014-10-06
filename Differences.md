@@ -80,6 +80,16 @@ Gives:
                 ^
 ```
 
+## [Explicit type ascriptions required for implicits](https://github.com/typelevel/scala/pull/68)
+
+Every implicit def, val or var now requires an explicit type ascription with the Z-flag `-Zexplicit-implicit-type-ascriptions`.
+
+```
+/tmp/explicit.scala:2: error: Implicit definitions must have an explicit type ascription
+  implicit val noTypeAscription = 0
+                                ^
+```
+
 ## [Color REPL](https://github.com/typelevel/scala/pull/63)
 
 ![screen shot 2014-09-27 at 1 06 59 pm](https://cloud.githubusercontent.com/assets/37715/4431806/9e9cdae4-4679-11e4-84cb-3c97c2e813d7.png)
