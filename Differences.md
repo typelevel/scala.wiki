@@ -20,7 +20,7 @@ val ¥ = "Yen"
 
 ## [-Zirrefutable-generator-patterns](https://github.com/typelevel/scala/pull/1)
 
-The flag `-Zirrefutable-generator-patterns` disables for-comprehension desugaring to use `withFilter`. For example, this code:
+The flag `-Zirrefutable-generator-patterns` makes pattern matches in left-hand sides of for-comprehensions irrefutable. For example, this code:
 
 ```scala
 object Irrefutable {
@@ -54,7 +54,7 @@ This has a few practical differences:
 * Without the flag, non-matching values will be filtered out
 * With the flag, partial patterns will trigger a warning and `scala.MatchError` could be thrown at runtime
 * Without the flag, you can't have patterns on the left hand side unless the right hand side has `withFilter`
-* With the flag, for-comprehension desugaring only needs `flatMap` and `map`
+* With the flag, desugaring generators in for-comprehension only needs `flatMap` and `map`; `withFilter` is used only for desugaring `if`.
 
 ## [@implicitAmbiguous annotation](https://github.com/typelevel/scala/pull/32)
 
