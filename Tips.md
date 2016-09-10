@@ -1,3 +1,5 @@
+# Update -- the information on this wiki page is very out of date, please see the instructions for working with the new SBT build here: https://github.com/scala/scala#build-setup
+
 * Use `test/partest --grep PATTERN` to only run tests matching *PATTERN*. (Or: tools/partest-ack PATTERN)
 * Use `files/pos` and `files/neg` to ensure code compiles or not, respectively.
 * Add `foo.scala` and `foo.check` to `files/run` to ensure that the test produces the right output.
